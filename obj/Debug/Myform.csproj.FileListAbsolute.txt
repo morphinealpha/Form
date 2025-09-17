@@ -1,0 +1,15 @@
+C:\Users\moyam\source\repos\Myform\Myform\bin\Debug\Myform.exe.config
+C:\Users\moyam\source\repos\Myform\Myform\bin\Debug\Myform.exe
+C:\Users\moyam\source\repos\Myform\Myform\bin\Debug\Myform.pdb
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform.csproj.AssemblyReference.cache
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\MainWindow.baml
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\MainWindow.g.cs
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\App.g.cs
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform_MarkupCompile.cache
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform.g.resources
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform.Properties.Resources.resources
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform.csproj.GenerateResource.cache
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform.csproj.CoreCompileInputs.cache
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform.exe
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform.pdb
+C:\Users\moyam\source\repos\Myform\Myform\obj\Debug\Myform.exe.config
